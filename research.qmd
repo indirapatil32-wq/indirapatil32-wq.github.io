@@ -1,0 +1,68 @@
+---
+pagetitle: "Research"
+body-classes: research-page
+---
+
+:::: {.research-box}
+## Journal Articles
+
+::: pub
+Wiese, L. J., **Patil, I.**, Schiff, D. S., & Magana, A. J. (2025). AI ethics education: A systematic literature review. *Computers and Education: Artificial Intelligence*, 100405. <https://doi.org/10.1016/j.caeai.2025.100405>
+:::
+
+::: pub
+**Patil, I.**, Jain, C., Shah, R., & Mathur, S. (2024). Surveyor physical and emotional well-being: Learning from Indian context. *Journal of Development Effectiveness*, 16(3), 349–362. <https://doi.org/10.1080/19439342.2024.2376547>
+:::
+
+::: pub
+Dyer, C., Jacob, S., **Patil, I.**, & Mishra, P. (2022). Connecting families with schools: The bureaucratised relations of 'accountability' in Indian elementary schooling. *Third World Quarterly*. <https://doi.org/10.1080/01436597.2022.2070469>
+:::
+
+::: pub
+Jacob, S., Natarajan, B., & **Patil, I.** (2015). Explaining village-level development trajectories through schooling in Karnataka. *Economic and Political Weekly, Review of Rural Affairs*, 50(52). <https://publications.azimpremjiuniversity.edu.in/315/>
+:::
+::::
+
+:::: {.research-box}
+## Book Chapters
+
+::: pub
+**Patil, I.**, & Schiff, D. S. (Forthcoming 2027). AI, policy, and power. In S. Dan, N. Mäntylä, & J. E. Fountain (Eds.), *Artificial intelligence and power in government: Law, policy and management*. Palgrave Macmillan. <https://link.springer.com/book/9783032018922>
+:::
+::::
+
+:::: {.research-box}
+## Public Scholarship
+
+::: pub
+**Patil, I.**, & Drukarch, H. (2024). From compliance checkbox to best practice: The value of AI impact assessments. *Responsible AI Institute*. <https://www.responsible.ai/news/from-compliance-checkbox-to-best-practice-the-value-of-ai-impact-assessments/>
+:::
+
+::: pub
+Tripathi, S., Jain, C., **Patil, I.**, & Mathur, S. (2022). Three ways theories of change are helping evaluate a complex initiative to improve waste pickers' lives. *3ie Blogs*. <https://www.3ieimpact.org/blogs/three-ways-theories-change-are-helping-evaluate-complex-initiative-improve-waste-pickers>
+:::
+
+::: pub
+**Patil, I.**, & Dang, A. (2022). Sanitation-linked livelihoods project: Six key insights from a learning study. *3ie Blogs*. <https://www.3ieimpact.org/blogs/sanitation-linked-livelihoods-project-six-key-insights-learning-study>
+:::
+
+::: pub
+Dang, A., & **Patil, I.** (2022). How sanitation collectives in India help the marginalized earn livelihood and respect. *3ie Blogs*. <https://www.3ieimpact.org/blogs/how-sanitation-collectives-india-help-marginalized-earn-livelihood-and-respect>
+:::
+
+::: pub
+**Patil, I.** (2020). Teacher accountability: Non-teaching work over classroom engagement. *Ideas for India*. <https://www.ideasforindia.in/topics/human-development/teacher-accountability-non-teaching-work-over-classroom-engagement>
+:::
+
+::: pub
+**Patil, I.** (2020). Containment and welfare: Rajasthan's two-pronged response to Covid-19. *Azim Premji University Practice Connect*. <https://practiceconnect.azimpremjiuniversity.edu.in/containment-and-welfare-rajasthans-two-pronged-response-to-covid-19/>
+:::
+::::
+
+:::: {.research-box}
+## Data and Infrastructure
+
+::: pub
+**AI SHARE: AI Survey Hub for Attitudes and Research Exchange.** A searchable database of survey questions about artificial intelligence, documenting how public views on AI have been measured, who has been asked, and whose voices are missing. Governance and Responsible AI Lab (GRAIL), Purdue University. Graduate Lead. <https://www.grail-lab.org/ai-share/>
+:::
+::::

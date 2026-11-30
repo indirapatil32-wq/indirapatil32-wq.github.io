@@ -1,0 +1,27 @@
+---
+pagetitle: "Indira Patil"
+include-in-header:
+  - text: |
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+---
+
+```{=html}
+<div class="home-hero">
+  <img src="files/headshot.jpg" class="headshot" alt="Indira Patil">
+  <hr class="home-rule">
+  <div class="icon-row">
+    <a href="https://scholar.google.com/citations?user=VPigVoUAAAAJ&hl=en" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+    <a href="https://orcid.org/0000-0003-0506-6968" title="ORCID" aria-label="ORCID"><i class="ai ai-orcid"></i></a>
+    <a href="https://www.linkedin.com/in/indira-patil-1943811a5/" title="LinkedIn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+    <a href="mailto:ipatil@purdue.edu" title="Email" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+  </div>
+</div>
+```
+
+Greetings! I’m a PhD candidate in the Department of Political Science at Purdue University, and a graduate affiliate with the [Governance and Responsible AI Lab (GRAIL)](https://www.grail-lab.org/) at Purdue, and the [International Politics and Responsible Tech (iPART) Lab](https://www.swatisrivastava.com/lab.html) at the University of Maryland, College Park.
+
+I specialize in public policy and research methodology, focusing on AI policy and ethics. I study participation and power in AI governance: examining who takes part in shaping AI policy, whose voices actually influence what governments decide, and how AI and civic literacy can broaden public participation in governance. I also study the development and evaluation of AI auditing tools and frameworks, and platform transparency. I use a multi-method approach in my research, combining computational and experimental methods with qualitative research.
+
+My work has been published in *Computers and Education: Artificial Intelligence*, *Third World Quarterly*, *Journal of Development Effectiveness*, and *Economic and Political Weekly*.
+
+Before Purdue, I worked with the [International Initiative for Impact Evaluation (3ie)](https://www.3ieimpact.org/) on impact and process evaluations of education, livelihood, health, and sanitation programs in India, and on research transparency and ethics. I have a Master’s in Development from Azim Premji University, India, and a Bachelor’s in Electronics and Communication Engineering from Visvesvaraya Technological University, India.

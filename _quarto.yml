@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: docs        # GitHub Pages can serve straight from /docs
+
+website:
+  title: "Indira Patil"
+  search: false
+  site-url: "https://indirapatil32-wq.github.io"   # change to https://indirapatil.com once the domain is set up
+  navbar:
+    left:
+      - href: index.qmd
+        text: Welcome
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+  page-footer:
+    center: "© 2026 Indira Patil"
+
+format:
+  html:
+    theme: litera
+    css: styles.css
+    toc: false
+    anchor-sections: false   # headings are not clickable links

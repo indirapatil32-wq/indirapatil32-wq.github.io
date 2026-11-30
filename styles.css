@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap');
+
+/* Small tweaks on top of the litera theme */
+.pub {
+  margin-bottom: 0.9rem;
+  padding-left: 1.2rem;
+  text-indent: -1.2rem;     /* hanging indent like the CV */
+}
+.status {
+  color: #6c757d;
+  font-style: italic;
+}
+h2 {
+  border-bottom: 1px solid #dee2e6;
+  padding-bottom: 0.3rem;
+  margin-top: 2rem;
+}
+
+/* ---- Home page: centred photo + icon row (Walker-style) ---- */
+.home-hero { text-align: center; margin-top: 1rem; margin-bottom: 2rem; }
+.home-hero .headshot {
+  width: 420px;
+  max-width: 95%;
+  border-radius: 12px;
+}
+.home-rule { width: 60%; margin: 1.5rem auto 1rem auto; opacity: 0.25; }
+.icon-row { display: flex; justify-content: center; gap: 1.1rem; font-size: 1.1rem; }
+.icon-row a { color: #555555; text-decoration: none; }
+.icon-row a:hover { color: #000000; }
+
+/* ---- Centre the navbar links (desktop); title stays on the left ---- */
+@media (min-width: 992px) {
+  #navbarCollapse .navbar-nav.me-auto {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0 !important;
+    gap: 2rem;              /* space between Home / Research / Teaching / CV */
+  }
+}
+
+/* ---- Navbar text: name bold black, all items in capitals ---- */
+.navbar .navbar-brand,
+.navbar .navbar-title {
+  color: #000000 !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.navbar .nav-link .menu-text {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.75rem;
+}
+
+/* ---- Teaching page: smaller headings ---- */
+.teaching-page h2 { font-size: 1.3rem; }
+.teaching-page h3 { font-size: 1.1rem; margin-top: 1.5rem; margin-bottom: 1.1rem; }
+
+/* ---- Navbar colour: soft cream ---- */
+.navbar {
+  background-color: #F6F1E6 !important;
+  border-bottom: 1px solid #E4DCCB;
+}
+.navbar .nav-link,
+.navbar .nav-link .menu-text { color: #333333 !important; }
+.navbar .nav-link:hover .menu-text,
+.navbar .nav-link.active .menu-text { color: #000000 !important; }
+
+/* ---- Research page: each section in a box ---- */
+.research-box {
+  border: 1px solid #E4DCCB;
+  border-radius: 10px;
+  background: #FDFBF6;
+  padding: 1.2rem 1.5rem 0.6rem 1.5rem;
+  margin-bottom: 1.8rem;
+}
+.research-box h2 {
+  font-size: 1.3rem;
+  margin-top: 0;
+  border-bottom: 1px solid #E4DCCB;
+}
+.research-box .pub a { word-break: break-all; }
+
+/* ---- Links in page text: blue, no underline ---- */
+main a, #quarto-content a { text-decoration: none !important; }
+
+/* ---- Page text: Source Serif 4 for headings/lists; paragraphs keep the theme's Georgia ---- */
+main { font-size: 12pt; }   /* body text only; navbar keeps its original size */
+main, main h1, main h2, main h3, main h4, main .btn {
+  font-family: 'Source Serif 4', Georgia, serif !important;
+}
+body { line-height: 1.65; }
+
+/* ---- Justified paragraphs (not the citation entries) ---- */
+main p, main blockquote p { text-align: justify; hyphens: auto; }
+main .pub, main .pub p { text-align: left; hyphens: manual; }
+
+/* ---- Navbar font: Inter (clean sans-serif) ---- */
+.navbar, .navbar .navbar-title, .navbar .nav-link, .navbar .menu-text {
+  font-family: 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif !important;
+}
+
+/* ---- Page text colour: near-black instead of the theme's grey ---- */
+main, main p, main li, main blockquote, main h1, main h2, main h3, main h4 { color: #111111; }
+/* Teaching quotes keep the theme's original grey */
+main blockquote, main blockquote p { color: hsl(210, 10.34%, 47.75%); }

@@ -1,0 +1,55 @@
+---
+pagetitle: "Teaching"
+body-classes: teaching-page
+---
+
+## Independent Instructor
+
+- POL 120: Introduction to Public Policy and Public Administration (Summer 2026)
+
+## Teaching Assistant
+
+- POL 605: Causal Inference (Graduate, Spring 2025)
+- POL 130: Introduction to International Relations (Spring 2025)
+
+## Guest Lectures
+
+- Difference-in-Difference and Fixed Effects, Causal Inference (Graduate course), Purdue University (March 2025)
+- Impact Evaluation, Program Design and Evaluation (Master's course), Azim Premji University (May 2022)
+- Process Tracing, Program Design and Evaluation (Master's course), Azim Premji University (April 2016)
+
+## Student Feedback
+
+### Introduction to Public Policy and Public Administration (Instructor)
+
+**Clear structure and organization**
+
+> "Very accessible weekly agendas with clear communication."
+
+> "I liked the way the course was split up into learning the basics and applying the knowledge."
+
+> "This course was excellent, and it significantly contributed to my success in the class. Everything is well thought out and catered to the students."
+
+**Course content and assessment**
+
+> "I think my instructor picked great articles and readings and I enjoyed how they broke up the readings. I also appreciate the thorough feedback from my policy memos."
+
+> "Professor Patil has been very helpful and understanding throughout this course. She has given me excellent feedback on my writing in class. The feedback has allowed me to understand what I did right and wrong to improve for next time."
+
+> "The instructor gave really good feedback for the policy memos. I was able to see what I did right and wrong to grow for next time."
+
+**Engaging learning environment**
+
+> "I enjoyed this course a lot, I do not typically take public policy courses and it really opened my mind to how the government functions on a foundational level and why they make the decisions they do."
+
+> "I loved the open discussions between my classmates and me."
+
+> "I really enjoyed the class, it gave a great foundation for public policy. The course was very accessible and the instructor was willing to answer any questions and be accommodating."
+
+### Causal Inference (Teaching Assistant and Lab Instructor)
+
+> "Indira was very helpful in guiding me through how to get started with both coding and statistical methodology as a beginner. I believe that one of her greatest strengths is her ability to clearly visualize concepts in causal inference by drawing some graph and explain them step by step."
+
+> "The labs were well organized and easy to understand. Solving the problem sets became much easier for us thanks to the effort she put into the lab sessions. Indira had good teaching skills and an engaging lecturing style during the guest lecture she gave."
+
+> "Indira is an excellent instructor in guiding students to solve quantitative problems. She's very patient and knowledgeable."
