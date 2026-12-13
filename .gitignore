@@ -4,3 +4,8 @@ files/headshot_circle.jpg
 docs/files/headshot_circle.jpg
 
 /.quarto/
+*.docx
+/index.html
+/research.html
+/teaching.html
+/cv.html
