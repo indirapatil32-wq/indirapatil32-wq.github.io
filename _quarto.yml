@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs        # GitHub Pages can serve straight from /docs
+  resources:
+    - files/
 
 website:
   title: "Indira Patil"
