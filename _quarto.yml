@@ -3,11 +3,12 @@ project:
   output-dir: docs        # GitHub Pages can serve straight from /docs
   resources:
     - files/
+    - CNAME
 
 website:
   title: "Indira Patil"
   search: false
-  site-url: "https://indirapatil32-wq.github.io"   # change to https://indirapatil.com once the domain is set up
+  site-url: "https://indirapatil.com"
   navbar:
     left:
       - href: index.qmd
