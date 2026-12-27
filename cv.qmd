@@ -2,6 +2,6 @@
 title: "Curriculum Vitae"
 ---
 
-[Download my CV (PDF)](files/Patil_CV.pdf?v=20261227a){.btn .btn-outline-primary}
+[Download my CV (PDF)](files/Patil_CV.pdf?v=20261227b){.btn .btn-outline-primary}
 
-<iframe src="files/Patil_CV.pdf?v=20261227a" width="100%" height="900px" style="border:1px solid #dee2e6; margin-top:1rem;"></iframe>
+<iframe src="files/Patil_CV.pdf?v=20261227b" width="100%" height="900px" style="border:1px solid #dee2e6; margin-top:1rem;"></iframe>
